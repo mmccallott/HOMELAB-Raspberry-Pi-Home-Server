@@ -9,8 +9,6 @@ A Raspberry Pi 3 B+ home server running **Home Assistant** and **Pi-hole** using
 - **System Storage:** 16 GB microSD card
 - **External Storage:** Seagate 1 TB USB hard drive (ext4)
 - **Management Computer:** MacBook Air
-- **Router:** TP-Link AX3000 4-Stream Wi-Fi 6 Router
-- **Internet Provider:** Spectrum
 
 ## Software & Services
 
