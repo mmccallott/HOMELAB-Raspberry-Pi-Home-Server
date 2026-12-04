@@ -1,8 +1,6 @@
-# Raspberry Pi Home Server — Build Guide
+# Raspberry Pi Homelab — Build Guide
 
-This guide documents the setup of a Raspberry Pi 3 B+ home server running Home Assistant and Pi-hole with Docker. Application data and Docker storage are located on an external 1 TB USB hard drive.
-
-The Raspberry Pi is managed remotely from a MacBook Air over SSH.
+This guide documents the setup of a Raspberry Pi 3 B+ homelab running Home Assistant and Pi-hole with Docker. Application data and Docker storage are located on an external 1 TB USB hard drive.
 
 ---
 
@@ -14,8 +12,6 @@ The Raspberry Pi is managed remotely from a MacBook Air over SSH.
 - 16 GB microSD card
 - Seagate 1 TB USB external hard drive
 - MacBook Air for remote administration
-- TP-Link AX3000 4-Stream Wi-Fi 6 Router
-- Spectrum internet service
 
 ### Operating System
 
@@ -25,8 +21,7 @@ The Pi was configured with:
 - Hostname: `<your_hostname>`
 - Username: `<your_username>`
 - SSH access for remote administration
-- Wi-Fi network connectivity
-- Time zone: `America/Los_Angeles`
+- Wi-Fi network connectivity (soon to be ethernet)
 
 The Raspberry Pi is managed from the Mac using Terminal and SSH.
 
@@ -325,7 +320,7 @@ The DNS server reported by the command should be `<pi_ip_address>`.
 
 ## 12. Reserve the Raspberry Pi's IP Address
 
-Logged into the TP-Link AX3000 router.
+Logged into the router.
 
 Under the router's Address Reservation settings, created a reservation for the Raspberry Pi using its MAC address.
 
@@ -386,7 +381,6 @@ The Raspberry Pi's IP address is reserved in the router, and the router distribu
 
 ### Future Improvements
 
-- Integrate the Philips Hue Bridge with Home Assistant.
 - Add a Zigbee USB coordinator.
 - Configure automated backups.
 - Consider moving the Raspberry Pi to a wired Ethernet connection for improved network reliability.
