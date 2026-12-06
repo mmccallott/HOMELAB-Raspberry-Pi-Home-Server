@@ -18,6 +18,7 @@ A Raspberry Pi 3 B+ home server running **Home Assistant** and **Pi-hole** using
 | Docker Compose | Manages application containers |
 | Home Assistant | Smart home automation and device management |
 | Pi-hole | Network-wide DNS filtering and ad blocking |
+| Homarr | Homepage For Software |
 
 ## Network Configuration
 
